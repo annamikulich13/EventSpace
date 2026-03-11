@@ -1,0 +1,215 @@
+==================================================
+ДИЗАЙН-ТОКЕНЫ ПРОЕКТА: EventSpace (Open Air Фестиваль)
+==================================================
+
+[ОБЩАЯ ИНФОРМАЦИЯ]
+Название проекта: Музыкальный фестиваль на поляне Open Air
+Тип: Сайт мероприятия (Event)
+Макет: Desktop - 1
+Размер макета: 1440px × 1024px
+
+==================================================
+[ЦВЕТОВАЯ ПАЛИТРА]
+==================================================
+
+Основные цвета:
+--color-primary: #FFFFFF (белый - основной текст)
+--color-background: #FFFFFF (фон страницы)
+--color-dark: #111111 (темный фон для header и footer)
+--color-dark-transparent: rgba(17, 17, 17, 0.8) (полупрозрачный темный фон)
+--color-overlay: rgba(30, 30, 30, 0.4) (затемнение на баннере)
+--color-footer-bg: #342828 (альтернативный темный фон футера)
+
+Акцентные цвета:
+--color-accent-red: #FD1C1C (красный для "ДАТА")
+--color-accent-red-2: #FF1919 (красный для "ЛОКАЦИЯ", "БИЛЕТЫ", "СПИКЕРЫ")
+--color-accent-red-3: #BB2121 (красный для "Open Air")
+--color-accent-red-4: #FD4242 (красный для кнопки)
+--color-accent-red-transparent: rgba(255, 25, 25, 0.8) (полупрозрачный красный для линии)
+
+Тени:
+--box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25)
+
+Границы:
+--border-white: 1px solid #FFFFFF (белая линия в футере)
+
+==================================================
+[ТИПОГРАФИКА]
+==================================================
+
+Шрифты:
+
+1. HeadlandOne (для "Open Air"):
+--font-family-headland: 'HeadlandOne', serif
+--font-size-headland: 96px
+--line-height-headland: 120px
+--font-weight-headland: 400
+--color-headland: #BB2121
+
+2. Noto Serif KR (для "Музыкальный фестиваль на поляне"):
+--font-family-noto: 'Noto Serif KR', serif
+--font-size-noto: 36px
+--line-height-noto: 43px
+--font-weight-noto: 400
+--color-noto: #FFFFFF
+
+3. ABeeZee (основной шрифт):
+--font-family-abeezee: 'ABeeZee', sans-serif
+--font-weight-abeezee: 400
+
+   Размеры ABeeZee:
+   --font-size-36: 36px (даты "15-18 ИЮНЯ 2026")
+   --font-size-32: 32px (кнопка "КУПИТЬ БИЛЕТ")
+   --font-size-24: 24px (заголовки карточек: ДАТА, ЛОКАЦИЯ, СПИКЕРЫ, БИЛЕТЫ)
+   --font-size-20: 20px (значения карточек и навигация)
+   --font-size-16: 16px (текст в футере)
+
+4. Inter (для навигации и EVENT TO GO):
+--font-family-inter: 'Inter', sans-serif
+--font-weight-inter: 400
+--font-size-inter: 24px (EVENT TO GO)
+--font-size-inter: 20px (навигация: О МЕРОПРИЯТИИ, ПРОГРАММА и т.д.)
+
+==================================================
+[РАЗМЕРЫ И ОТСТУПЫ]
+==================================================
+
+Контейнеры:
+--header-height: 85px
+--banner-height: 553px
+--footer-height: 110px
+--content-width: 1440px
+
+Баннер:
+--banner-width: 1450px
+--banner-top: 76px
+
+Иконки карточек:
+--icon-size: 70px
+--icon-top: 702px
+--icon-date-left: 60px
+--icon-location-left: 402px
+--icon-speaker-left: 744px
+--icon-ticket-left: 1091px
+
+Заголовки карточек:
+--card-title-top: 702px
+--date-title-left: 160px
+--location-title-left: 502px
+--speaker-title-left: 829px
+--ticket-title-left: 1191px
+
+Текст карточек:
+--card-text-top: 741px
+--date-text-left: 153px
+--location-text-left: 495px
+--speaker-text-left: 838px
+--ticket-text-left: 1191px
+
+Кнопка:
+--button-width: 467px
+--button-height: 65px
+--button-left: 495px
+--button-top: 802px
+--button-bg: #FD4242
+--button-text-top: 819px
+--button-text-left: 609px
+--button-text-size: 32px
+
+Красная линия:
+--line-width: 98px
+--line-left: 1324px
+--line-top: 664px
+--line-border: 60px
+
+==================================================
+[ФУТЕР]
+==================================================
+
+Футер:
+--footer-bg: #111111
+--footer-bg-alt: #342828
+--footer-height: 110px
+--footer-top: 914px
+--footer-text-color: #FFFFFF
+--footer-text-size: 16px
+
+Навигация в футере:
+--nav-company-left: 282px
+--nav-company-top: 943px
+--nav-projects-left: 406px
+--nav-support-left: 503px
+--nav-top: 945px
+
+Контакты:
+--contacts-title-left: 829px
+--contacts-title-top: 943px
+--contacts-phone-left: 829px
+--contacts-phone-top: 968px
+--contacts-email-left: 829px
+--contacts-email-top: 993px
+
+Копирайт:
+--copyright-left: 282px
+--copyright-top: 981px
+
+Логотип в футере:
+--footer-logo-left: 68px
+--footer-logo-top: 958px
+--footer-logo-size: 24px
+
+Соцсети:
+--social-youtube-left: 1142px
+--social-youtube-top: 953px
+--social-video-left: 1201px
+--social-vk-left: 1261px
+--social-top: 953px
+--social-size: 38-41px
+
+Белая линия в футере:
+--footer-line-left: 250px
+--footer-line-top: 943px
+--footer-line-width: 60px
+--footer-line-border: 1px solid #FFFFFF
+
+==================================================
+[ИЗОБРАЖЕНИЯ]
+==================================================
+
+Фоновые изображения:
+--bg-image: url(i.png) (общий фон)
+--logo-image: url(17780) (логотип в шапке)
+
+Иконки:
+--icon-calendar: url(free-icon-calendar-2370264.png)
+--icon-location: url(free-icon-location-3894030.png)
+--icon-profile: url(free-icon-profile-1250689.png)
+--icon-ticket: url(free-icon-ticket-389801.png)
+
+Соцсети в футере:
+--social-telegram: url(telegram.png)
+--social-video: url(video.png)
+--social-vk: url(social.png)
+
+==================================================
+[СКРУГЛЕНИЯ]
+==================================================
+
+--border-radius-button: не указан (прямоугольник)
+--border-radius-line: 60px (красная линия)
+
+==================================================
+[ПРОЗРАЧНОСТЬ]
+==================================================
+
+--opacity-header: 0.8
+--opacity-overlay: 0.4
+--opacity-footer: 0.8
+--opacity-red-line: 0.8
+
+==================================================
+Примечания:
+- Все размеры указаны для десктопной версии (1440px)
+- Шрифты необходимо подключить: HeadlandOne, Noto Serif KR, ABeeZee, Inter
+- Для иконок использовать PNG с прозрачностью
+==================================================

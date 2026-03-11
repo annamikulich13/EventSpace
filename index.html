@@ -25,19 +25,19 @@
         >
           <ul class="nav__list">
             <li class="nav__item">
-              <a href="#" class="nav__link">О МЕРОПРИЯТИИ</a>
+              <a href="#hero__info" class="nav__link">О МЕРОПРИЯТИИ</a>
             </li>
             <li class="nav__item">
-              <a href="#" class="nav__link">ПРОГРАММА</a>
+              <a href="#program" class="nav__link">ПРОГРАММА</a>
             </li>
             <li class="nav__item">
-              <a href="#" class="nav__link">СТОИМОСТЬ</a>
+              <a href="tickets.html" class="nav__link">СТОИМОСТЬ</a>
             </li>
             <li class="nav__item">
-              <a href="#" class="nav__link">ОТЗЫВЫ</a>
+              <a href="#reviews" class="nav__link">ОТЗЫВЫ</a>
             </li>
             <li class="nav__item">
-              <a href="#" class="nav__link">О ЦЕНТРЕ</a>
+              <a href="#footer__contacts" class="nav__link">КОНТАКТЫ</a>
             </li>
           </ul>
         </nav>
@@ -48,14 +48,9 @@
       <section class="hero">
         <div class="hero__container">
           <div itemscope itemtype="https://schema.org/Event">
-            <meta
-              itemprop="description"
-              content="Ежегодный музыкальный фестиваль на поляне с участием DJ LOVEŠKI. Три дня музыки, атмосфера праздника и незабываемые впечатления"
-            />
-            <meta itemprop="url" content="https://musicfestival.by" />
             <meta itemprop="name" content="МУЗЫКАЛЬНЫЙ ФЕСТИВАЛЬ НА ПОЛЯНЕ" />
+
             <meta itemprop="startDate" content="2026-06-15" />
-            <meta itemprop="endDate" content="2026-06-18" />
 
             <div
               itemprop="location"
@@ -69,50 +64,28 @@
               />
             </div>
 
-            <div
-              itemprop="organizer"
-              itemscope
-              itemtype="https://schema.org/Organization"
-            >
-              <meta itemprop="name" content="EVENT TO GO" />
-            </div>
-
             <header class="hero__header">
               <h1 class="hero__title" itemprop="name">
                 МУЗЫКАЛЬНЫЙ ФЕСТИВАЛЬ НА ПОЛЯНЕ
               </h1>
               <p class="hero__dates">
-                <time
-                  class="hero__date"
-                  datetime="2026-06-15"
-                  itemprop="startDate"
-                  >15</time
-                >
+                <time class="hero__date" datetime="2026-06-15">15</time>
                 -
-                <time
-                  class="hero__date"
-                  datetime="2026-06-18"
-                  itemprop="endDate"
+                <time class="hero__date" datetime="2026-06-18"
                   >18 ИЮНЯ 2026</time
                 >
               </p>
             </header>
 
-            <figure
-              class="hero__figure"
-              itemprop="image"
-              itemscope
-              itemtype="https://schema.org/ImageObject"
-            >
+            <figure class="hero__figure">
               <img
                 src="images/festival-banner.jpg"
                 alt="Музыкальный фестиваль на поляне: люди, сцена и атмосфера праздника"
                 class="hero__image"
-                itemprop="contentUrl"
               />
             </figure>
 
-            <section class="hero__info">
+            <section class="hero__info" id="hero__info">
               <h2 class="visually-hidden">Информация о фестивале</h2>
 
               <article class="card">
@@ -125,67 +98,55 @@
                 <p class="card__text">15-18 ИЮНЯ</p>
               </article>
 
-              <article
-                class="card"
-                itemprop="location"
-                itemscope
-                itemtype="https://schema.org/Place"
-              >
+              <article class="card">
                 <img
                   src="images/icon-location.jpg"
                   alt="Иконка метка на карте"
                   class="card__icon-img"
                 />
                 <h3 class="card__title">ЛОКАЦИЯ</h3>
-                <p class="card__text" itemprop="name">ПАРК 300-ЛЕТИЯ</p>
-                <div
-                  itemprop="address"
-                  itemscope
-                  itemtype="https://schema.org/PostalAddress"
-                >
-                  <meta itemprop="addressLocality" content="Санкт-Петербург" />
-                  <meta itemprop="streetAddress" content="Парк 300-летия" />
-                </div>
+                <p class="card__text">ПАРК 300-ЛЕТИЯ</p>
               </article>
 
-              <article
-                class="card"
-                itemprop="performer"
-                itemscope
-                itemtype="https://schema.org/Person"
-              >
+              <article class="card">
                 <img
                   src="images/icon-speaker.jpg"
                   alt="Иконка микрофон"
                   class="card__icon-img"
                 />
                 <h3 class="card__title">СПИКЕРЫ</h3>
-                <p class="card__text" itemprop="name">DJ LOVEŠKI</p>
+                <p class="card__text">DJ LOVESKI</p>
               </article>
 
-              <article
-                class="card"
-                itemprop="offers"
-                itemscope
-                itemtype="https://schema.org/Offer"
-              >
+              <article class="card">
                 <img
                   src="images/icon-ticket.jpg"
                   alt="Иконка билет"
                   class="card__icon-img"
                 />
                 <h3 class="card__title">БИЛЕТЫ</h3>
-                <p class="card__text">
-                  ОТ <span itemprop="price" content="50">50</span>
-                  <span itemprop="priceCurrency" content="BYN">BYN</span>
-                </p>
+                <p class="card__text">ОТ 50 BYN</p>
               </article>
             </section>
-            <a href="#" class="button hero__button" itemprop="url"
-              >КУПИТЬ БИЛЕТ</a
-            >
+            <a href="#" class="button hero__button">КУПИТЬ БИЛЕТ</a>
           </div>
         </div>
+      </section>
+
+      <section id="program" class="section program">
+        <h2>ПРОГРАММА</h2>
+        <ul>
+          <li>15 июня: Открытие, DJ LOVESKI</li>
+          <li>16 июня: Рок-день</li>
+          <li>17 июня: Электронный день</li>
+          <li>18 июня: Закрытие, секретный хедлайнер</li>
+        </ul>
+      </section>
+
+      <section id="reviews" class="section reviews">
+        <h2>ОТЗЫВЫ</h2>
+        <p>Анна: "Отличный фестиваль, очень круто!" ⭐️⭐️⭐️⭐️⭐️</p>
+        <p>Михаил: "Будем в этом году снова" ⭐️⭐️⭐️⭐️</p>
       </section>
     </main>
 
@@ -193,35 +154,22 @@
       <div class="footer__container">
         <div class="footer__top">
           <p class="footer__event">EVENT TO GO</p>
-          <nav class="footer__nav">
-            <ul class="footer__nav-list">
-              <li><a href="#" class="footer__nav-link">О компании</a></li>
-              <li><a href="#" class="footer__nav-link">Проекты</a></li>
-              <li><a href="#" class="footer__nav-link">Поддержка</a></li>
-            </ul>
-          </nav>
-          <p class="footer__copyright">© 2026 Музыкальный фестиваль</p>
+          <address class="footer__contacts" id="footer__contacts">
+            <a href="tel:+375295862345">+375 29 586-23-45</a><br />
+            <a href="mailto:eventstogo@gmail.com">eventstogo@gmail.com</a>
+          </address>
+          <p class="footer__copyright">&copy; 2026 Музыкальный фестиваль</p>
         </div>
 
         <div class="footer__bottom">
-          <div class="footer__left">
-            <h4 class="footer__title">КОНТАКТЫ</h4>
-            <address class="footer__contacts">
-              <a href="tel:+375295862345">+375 29 586-23-45</a><br />
-              <a href="mailto:eventstogo@gmail.com">eventstogo@gmail.com</a>
-            </address>
-          </div>
-
-          <div class="footer__right">
-            <div class="footer__social">
-              <a href="#"
-                ><img src="images/icon-instagram.jpg" alt="Instagram"
-              /></a>
-              <a href="#"><img src="images/icon-vk.jpg" alt="VK" /></a>
-              <a href="#"
-                ><img src="images/icon-telegram.jpg" alt="Telegram"
-              /></a>
-            </div>
+          <div class="footer__social">
+            <a href="#"
+              ><img src="images/icon-instagram.jpg" alt="Instagram"
+            /></a>
+            <a href="#"><img src="images/icon-vk.jpg" alt="VK" /></a>
+            <a href="#"
+              ><img src="images/icon-telegram.jpg" alt="Telegram"
+            /></a>
           </div>
         </div>
       </div>
