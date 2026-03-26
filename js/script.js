@@ -1,14 +1,23 @@
-document.addEventListener('DOMContentLoaded', function () {
-  const container = document.querySelector('.container');
+document.addEventListener('DOMContentLoaded', () => {
+  console.log('DOM загружен, инициализация компонентов...');
 
-  const button = document.createElement('button');
-  button.textContent = 'Нажми меня';
-  container.appendChild(button);
+  if (typeof createCalendar === 'function') {
+    createCalendar();
+  } else {
+    console.error('Функция createCalendar не найдена');
+  }
 
-  button.addEventListener('click', function () {
-    alert('Привет! Всё работает!');
-    console.log('Клик в ' + new Date().toLocaleTimeString());
-  });
+  if (typeof createRegistrationForm === 'function') {
+    createRegistrationForm();
+  } else {
+    console.error('Функция createRegistrationForm не найдена');
+  }
 
-  console.log('Страница загружена');
+  if (typeof createCountdown === 'function') {
+    createCountdown();
+  } else {
+    console.error('Функция createCountdown не найдена');
+  }
+
+  console.log('Все компоненты загружены');
 });
