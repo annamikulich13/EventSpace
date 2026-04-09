@@ -1,3 +1,5 @@
+// js/components/calendar.js
+
 const events = [
   { id: 1, title: 'Открытие фестиваля', date: '2026-06-15', time: '18:00' },
   { id: 2, title: 'Рок-день', date: '2026-06-16', time: '19:00' },
@@ -5,10 +7,8 @@ const events = [
   { id: 4, title: 'Закрытие фестиваля', date: '2026-06-18', time: '21:00' },
 ];
 
-function createCalendar() {
+export function createCalendar() {
   const currentDate = '2026-06-16';
-  //const today = new Date().toISOString().split('T')[0]; // автоматически
-  //const currentDate = today;
   const calendarContainer = document.getElementById('calendar');
 
   if (!calendarContainer) {
@@ -27,13 +27,13 @@ function createCalendar() {
     }
 
     eventElement.innerHTML = `
-            <div class="event-info">
-                <span class="event-date">${event.date}</span>
-                <span class="event-title">${event.title}</span>
-                <span class="event-time">${event.time}</span>
-            </div>
-            <button class="select-btn" data-id="${event.id}">Выбрать</button>
-        `;
+      <div class="event-info">
+        <span class="event-date">${event.date}</span>
+        <span class="event-title">${event.title}</span>
+        <span class="event-time">${event.time}</span>
+      </div>
+      <button class="select-btn" data-id="${event.id}">Выбрать</button>
+    `;
 
     const button = eventElement.querySelector('.select-btn');
     button.onclick = () => {

@@ -22,7 +22,6 @@
   width: auto;
 }
 
-/* Бургер-меню */
 .burger-toggle {
   display: none;
 }
@@ -47,7 +46,6 @@
   transition: all 0.3s ease;
 }
 
-/* Десктопное меню */
 .nav__list {
   display: flex;
   gap: var(--spacing-xl);
@@ -66,28 +64,6 @@
   color: var(--color-accent);
 }
 
-/* Десктопное меню (от 769px и выше) */
-@media (min-width: 769px) {
-  .nav__list {
-    display: flex;
-    gap: var(--spacing-xl);
-    list-style: none;
-  }
-
-  .nav__link {
-    font-family: var(--font-family-secondary);
-    font-size: var(--font-size-md);
-    color: var(--color-white);
-    text-decoration: none;
-    transition: all 0.3s ease;
-  }
-
-  .nav__link:hover {
-    color: var(--color-accent);
-  }
-}
-
-/* Планшеты и мобильные (до 768px) */
 @media (max-width: 768px) {
   .header {
     height: 70px;

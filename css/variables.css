@@ -1,5 +1,4 @@
 :root {
-  /* Цвета из макета */
   --color-primary: #111111;
   --color-secondary: #342828;
   --color-accent: #fd4242;
@@ -7,7 +6,6 @@
   --color-text-light: #999999;
   --color-white: #ffffff;
 
-  /* Типография из макета */
   --font-family-main: 'ABeeZee', sans-serif;
   --font-family-secondary: 'Inter', sans-serif;
   --font-size-xs: 14px;
@@ -17,7 +15,6 @@
   --font-size-xl: 32px;
   --font-size-xxl: 36px;
 
-  /* Отступы по макету */
   --spacing-xs: 5px;
   --spacing-sm: 10px;
   --spacing-md: 20px;
@@ -25,21 +22,17 @@
   --spacing-xl: 40px;
   --spacing-xxl: 60px;
 
-  /* Размеры элементов */
   --header-height: 85px;
   --icon-size: 70px;
   --button-width: 467px;
   --button-height: 65px;
 
-  /* Тени */
   --box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
 
-  /* Прозрачность */
   --opacity-header: 0.8;
   --opacity-footer: 0.8;
   --opacity-overlay: 0.4;
 
-  /* Breakpoints */
   --breakpoint-tablet: 768px;
   --breakpoint-desktop: 1024px;
 }

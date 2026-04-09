@@ -256,6 +256,32 @@
           </div>
         </div>
       </section>
+      <!-- Секция с мероприятиями из Eventbrite API -->
+<section id="events-section" class="section events-api">
+  <div class="container">
+    <h2 class="section__title">🎫 МЕРОПРИЯТИЯ РЯДОМ</h2>
+    
+    <!-- Кнопки управления -->
+    <div class="api-controls">
+      <button id="refresh-btn" class="btn-api">🔄 Обновить</button>
+      <button id="clear-cache-btn" class="btn-api">🗑 Очистить кэш</button>
+    </div>
+    
+    <!-- Форма поиска -->
+    <form id="searchForm" class="api-search">
+      <input type="text" id="searchInput" placeholder="Поиск мероприятий..." />
+      <button type="submit">🔍 Найти</button>
+    </form>
+    
+    <!-- Индикатор загрузки -->
+    <div id="loading-indicator" style="display:none; text-align:center; padding:20px;">
+      ⏳ Загрузка мероприятий...
+    </div>
+    
+    <!-- Контейнер для результатов -->
+    <div id="results" class="events-grid"></div>
+  </div>
+</section>
     </main>
 
     <footer id="footer" class="footer">
@@ -306,9 +332,6 @@
         </div>
       </div>
     </footer>
-    <script src="js/components/calendar.js"></script>
-    <script src="js/components/registrationForm.js"></script>
-    <script src="js/components/countdown.js"></script>
-    <script src="js/script.js"></script>
+    <script src="js/script.js" type="module"></script>
   </body>
 </html>
